@@ -5,7 +5,7 @@
 /** Aula ao vivo */
 export const EVENTO = {
   data: '21/12',
-  hora: '20h', // TODO: confirmar horário com o Davi
+  hora: '20h',
   formato: 'Ao vivo e gratuita',
 }
 

@@ -25,12 +25,12 @@ const HEADLINES = [
 ]
 
 /* Calendário OAB 49 (divulgado pela OAB em 21/05/2026; confirmar no edital).
-   Cronograma 120D: 17 semanas antes da 1ª fase (09/05/2027). */
+   Início do cronograma 120D confirmado pelo Davi em 02/12/2026. */
 const DATAS = [
   { lab: 'Edital', day: '22/01/2027', desc: 'Publicação prevista do edital do 49º Exame de Ordem.', hl: false },
   { lab: 'Inscrições', day: '29/01 a 05/02', desc: 'Período previsto de inscrição no site da FGV.', hl: false },
   { lab: '1ª fase', day: '09/05/2027', desc: 'Prova objetiva: 80 questões, você precisa acertar 40.', hl: true },
-  { lab: 'Cronograma VDE', day: '11/01/2027', desc: 'Início do cronograma de 120 dias do Método VDE.', hl: false },
+  { lab: 'Cronograma VDE', day: '18/01/2027', desc: 'Início do cronograma de 120 dias do Método VDE.', hl: false },
 ]
 
 /* Os 5 passos são os mesmos da plataforma VDE (Resumo, Questões, Lei Seca,
