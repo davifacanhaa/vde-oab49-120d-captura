@@ -17,7 +17,7 @@ export const EVENTO = {
  */
 export const WHATSAPP = {
   numero: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '',
-  texto: 'Quero minha vaga na aula da Turma de 120 dias',
+  texto: 'Quero o material dos temas mais cobrados na OAB',
 }
 
 export function whatsappLink() {

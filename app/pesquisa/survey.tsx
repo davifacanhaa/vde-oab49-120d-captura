@@ -66,7 +66,7 @@ export default function Survey() {
         </p>
         {step === 0 && (
           <p className="survey-intro">
-            Antes de finalizar, responde umas perguntas rápidas. Leva menos de 1 minuto e me ajuda a preparar a aula pra você.
+            Antes de liberar o material dos temas mais cobrados na OAB, responde umas perguntas rápidas. Leva menos de 1 minuto e me ajuda a preparar a aula pra você.
           </p>
         )}
         <div className="survey-bar" aria-hidden="true"><span style={{ width: `${progress}%` }} /></div>
