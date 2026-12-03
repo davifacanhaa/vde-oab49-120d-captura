@@ -4,7 +4,7 @@ Aula gratuita em 21/12 às 20h. Cronograma da turma começa em 18/01/2027.
 
 ## Git
 
-Ainda sem GitHub: repositório só local em `~/vde-oab49-120d-captura` (branch `main`). Página ainda não está no ar.
+https://github.com/davifacanhaa/vde-oab49-120d-captura (privado, branch `main`). Página ainda não está no ar.
 
 ## Planilha de leads
 
@@ -48,4 +48,4 @@ Depois de configurar, refazer o deploy (`vercel --prod`), porque variável `NEXT
 ## Pendências
 
 - Trocar os depoimentos (ainda são prints da 90D)
-- Criar o repositório no GitHub e publicar na Vercel
+- Publicar na Vercel
