@@ -44,16 +44,13 @@ const PASSOS = [
   { t: 'Videoaula', p: 'Se ainda restou dúvida depois dos passos anteriores, a videoaula do tema entra para destravar aquele ponto específico.' },
 ]
 
-/* Depoimentos reais: prints das mensagens dos alunos aprovados
-   (vieram da captura da OAB 48 e citam o cronograma de 90 dias).
-   TODO: trocar por prints de aprovados da Turma de 120 dias.
+/* Depoimentos reais: prints das mensagens de alunos aprovados da Turma de 120 dias.
    Arquivos em public/depoimentos/. */
 const DEPOIMENTOS = [
-  { src: '/depoimentos/dep-46-pontos.png', w: 764, h: 810, alt: 'Aluna aprovada com 46 pontos: o cronograma de 90 dias foi essencial e passou de primeira.' },
-  { src: '/depoimentos/dep-55-80.png', w: 1052, h: 672, alt: 'Aluna aprovada com 55 de 80 na primeira tentativa, no 9º período, com o VDE 90 dias.' },
-  { src: '/depoimentos/dep-49-80.png', w: 588, h: 458, alt: 'Aluna aprovada com 49 de 80, mãe de 2 e com rotina cheia, usando o cronograma de 90 dias.' },
-  { src: '/depoimentos/dep-solenidade.png', w: 834, h: 316, alt: 'Aluna aprovada depois de 2 reprovações e 4 anos de formada, com o cronograma de 90 dias.' },
-  { src: '/depoimentos/dep-41-pontos.png', w: 1034, h: 380, alt: 'Aluno aprovado com 41 pontos depois do curso de 90 dias.' },
+  { src: '/depoimentos/dep-120d-nocaute.png', w: 706, h: 1060, alt: 'Aluna que conheceu o VDE na Revisão Nocaute, estudou na turma de 120 dias e foi aprovada na 1ª fase.' },
+  { src: '/depoimentos/dep-120d-qlr.png', w: 474, h: 672, alt: 'Aluna da turma de 120 dias aprovada no 40º Exame: fez 12 simulados e destaca os gabaritos comentados e o acolhimento da equipe.' },
+  { src: '/depoimentos/dep-120d-53-80.png', w: 458, h: 698, alt: 'Aluna da turma de 120 dias aprovada com 53 de 80: recomenda de olhos fechados.' },
+  { src: '/depoimentos/dep-120d-rotina.png', w: 562, h: 626, alt: 'Aluna que trabalha o dia todo e pega 2h de estrada foi aprovada com o cronograma da turma de 120 dias.' },
 ]
 
 const IconLive = () => (
