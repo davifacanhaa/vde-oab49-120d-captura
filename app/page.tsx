@@ -47,7 +47,6 @@ const PASSOS = [
 /* Depoimentos reais: prints das mensagens de alunos aprovados da Turma de 120 dias.
    Arquivos em public/depoimentos/. */
 const DEPOIMENTOS = [
-  { src: '/depoimentos/dep-120d-nocaute.png', w: 706, h: 1060, alt: 'Aluna que conheceu o VDE na Revisão Nocaute, estudou na turma de 120 dias e foi aprovada na 1ª fase.' },
   { src: '/depoimentos/dep-120d-qlr.png', w: 474, h: 672, alt: 'Aluna da turma de 120 dias aprovada no 40º Exame: fez 12 simulados e destaca os gabaritos comentados e o acolhimento da equipe.' },
   { src: '/depoimentos/dep-120d-53-80.png', w: 458, h: 698, alt: 'Aluna da turma de 120 dias aprovada com 53 de 80: recomenda de olhos fechados.' },
   { src: '/depoimentos/dep-120d-rotina.png', w: 562, h: 626, alt: 'Aluna que trabalha o dia todo e pega 2h de estrada foi aprovada com o cronograma da turma de 120 dias.' },
