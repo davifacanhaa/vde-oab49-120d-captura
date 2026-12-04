@@ -1,7 +1,6 @@
 import Image from 'next/image'
 import Fx from './fx'
 import LeadForm from './lead-form'
-import Testimonials from './testimonials'
 import CountUp from './count-up'
 import { EVENTO } from './config'
 
@@ -42,14 +41,6 @@ const PASSOS = [
   { t: 'Lei Seca', p: 'Mais de 90% das questões da OAB saem da lei, então a leitura dos artigos que mais caem entra no cronograma de todo dia.' },
   { t: 'Caderno Digital', p: 'Você anota na plataforma o que aprendeu e onde errou. Esse caderno vira o seu material de revisão na reta final.' },
   { t: 'Videoaula', p: 'Se ainda restou dúvida depois dos passos anteriores, a videoaula do tema entra para destravar aquele ponto específico.' },
-]
-
-/* Depoimentos reais: prints das mensagens de alunos aprovados da Turma de 120 dias.
-   Arquivos em public/depoimentos/. */
-const DEPOIMENTOS = [
-  { src: '/depoimentos/dep-120d-qlr.png', w: 474, h: 672, alt: 'Aluna da turma de 120 dias aprovada no 40º Exame: fez 12 simulados e destaca os gabaritos comentados e o acolhimento da equipe.' },
-  { src: '/depoimentos/dep-120d-53-80.png', w: 458, h: 698, alt: 'Aluna da turma de 120 dias aprovada com 53 de 80: recomenda de olhos fechados.' },
-  { src: '/depoimentos/dep-120d-rotina.png', w: 562, h: 626, alt: 'Aluna que trabalha o dia todo e pega 2h de estrada foi aprovada com o cronograma da turma de 120 dias.' },
 ]
 
 const IconLive = () => (
@@ -139,19 +130,7 @@ export default function Page() {
         </div>
       </section>
 
-      {/* SEÇÃO 4: Depoimentos */}
-      <section className="sec">
-        <div className="wrap">
-          <div className="dep-box reveal">
-            <div className="dep-side">
-              <h2>O que os alunos falam do <span className="grad-text">VDE 1ª&nbsp;Fase</span>?</h2>
-            </div>
-            <Testimonials items={DEPOIMENTOS} />
-          </div>
-        </div>
-      </section>
-
-      {/* SEÇÃO 5: Quem é o Método VDE (faixa com o degradê oficial da marca) */}
+      {/* SEÇÃO 4: Quem é o Método VDE (faixa com o degradê oficial da marca) */}
       <section className="sec sec-brand">
         <div className="aurora" aria-hidden="true"><span /><span /><span /></div>
         <div className="wrap">

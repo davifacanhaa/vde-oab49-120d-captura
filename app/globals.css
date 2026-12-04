@@ -198,7 +198,7 @@ h2 { font-size: 24px; line-height: 1.28; text-align: center; }
 
 /* Faixa com o degradê oficial da marca, tudo em branco por cima.
    Cantos de cima arredondados: revelam o --bg do body, que é exatamente
-   o fundo da seção de depoimentos logo acima, então não precisa wrapper. */
+   o fundo da seção logo acima, então não precisa wrapper. */
 .sec-brand {
   background: var(--grad-brand); color: #fff;
   border-radius: 28px 28px 0 0;
@@ -255,45 +255,6 @@ h2 { font-size: 24px; line-height: 1.28; text-align: center; }
 .tl-body h3 { font-size: 20px; margin-top: 8px; }
 .tl-body p { color: var(--text-2); font-size: 14px; margin-top: 5px; max-width: 420px; }
 
-/* Depoimentos */
-.dep-box { background: var(--card); border-radius: var(--radius); overflow: hidden; display: grid; }
-.dep-side { padding: 26px 22px 4px; display: flex; align-items: center; }
-.dep-side h2 { text-align: left; font-size: 24px; }
-
-.dep-carousel { padding: 6px 0 24px; min-width: 0; }
-.dep-track {
-  display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
-  padding: 4px 18px 6px; -webkit-overflow-scrolling: touch; scrollbar-width: none;
-  min-width: 0;
-}
-.dep-track::-webkit-scrollbar { display: none; }
-/* Cada card é o print real da mensagem, com a proporção original */
-.dep-card {
-  flex: 0 0 84%; scroll-snap-align: start; align-self: center;
-  background: var(--card); border: 1px solid var(--border);
-  border-radius: 18px; padding: 8px; overflow: hidden;
-  box-shadow: 0 6px 18px rgba(12, 3, 12, 0.05);
-}
-.dep-card img { width: 100%; height: auto; border-radius: 12px; }
-
-.dep-controls { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 4px; padding: 0 18px; }
-.dep-arrow {
-  width: 38px; height: 38px; border-radius: 50%; border: none; cursor: pointer; flex: none;
-  background: var(--roxo-soft); color: var(--roxo);
-  display: inline-flex; align-items: center; justify-content: center;
-  transition: opacity 0.2s ease, transform 0.2s ease;
-}
-.dep-arrow svg { width: 17px; height: 17px; }
-.dep-arrow:disabled { opacity: 0.35; cursor: default; }
-.dep-arrow:not(:disabled):hover { transform: scale(1.06); }
-.dep-dots { display: flex; align-items: center; gap: 7px; }
-.dep-dot {
-  width: 8px; height: 8px; border-radius: 50%; border: none; padding: 0; flex: none;
-  background: var(--border-strong); cursor: pointer;
-  transition: background 0.2s ease, transform 0.2s ease;
-}
-.dep-dot.active { background: var(--roxo); transform: scale(1.25); }
-
 /* Quem é o Método VDE */
 .stats { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 26px; }
 .stat { background: var(--card); border-radius: var(--radius); padding: 22px 20px; text-align: center; }
@@ -346,9 +307,6 @@ footer.site .legal { max-width: 680px; line-height: 1.6; }
   .tl-body h3 { font-size: 22px; }
   .tl-body p { font-size: 14.5px; }
 
-  .dep-card { flex-basis: 360px; }
-  .dep-side { padding: 32px 28px 6px; }
-  .dep-side h2 { font-size: 28px; }
 
   .stats { grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; }
   .stat { padding: 26px 20px; }
@@ -380,16 +338,6 @@ footer.site .legal { max-width: 680px; line-height: 1.6; }
   .tl-item.left .tl-body { grid-column: 1; grid-row: 1; text-align: right; padding-left: 0; padding-right: 6px; }
   .tl-item.left .tl-body p { margin-left: auto; }
 
-  .dep-box { grid-template-columns: 380px 1fr; min-height: 420px; }
-  .dep-side {
-    background: url('/gradiente2-vde1f.svg') left center / cover no-repeat;
-    padding: 48px 40px;
-  }
-  .dep-side h2 { font-size: 32px; }
-  .dep-carousel { display: flex; flex-direction: column; justify-content: center; padding: 0 0 8px; }
-  /* sem flex:none o track encolhe na coluna e corta os prints mais altos */
-  .dep-track { flex: none; }
-  .dep-card { flex-basis: 380px; }
 
   .stats { gap: 20px; margin-top: 36px; }
   .stat strong { font-size: 30px; }
@@ -513,15 +461,12 @@ footer.site .legal { max-width: 680px; line-height: 1.6; }
 .tl-item.left .step-chip { transform: translateX(8px); }
 .tl-item.in .step-chip { opacity: 1; transform: none; }
 
-/* Depoimentos: leve elevação ao passar o mouse */
-.dep-card { transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease; }
-.dep-card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(12, 3, 12, 0.12); }
 
 /* Movimento reduzido: tudo estático no estado final */
 @media (prefers-reduced-motion: reduce) {
   .aurora span, .live-dot, .date-card.hl, .btn-primary::after, .btn-light::after { animation: none !important; }
   .hero-in { animation: none; opacity: 1; transform: none; }
-  .dates .date-card, .stats .stat, .tl-dot, .tl-item .step-chip, .dep-card {
+  .dates .date-card, .stats .stat, .tl-dot, .tl-item .step-chip {
     transition: none !important; opacity: 1 !important; transform: none !important; filter: none !important;
   }
   .timeline::before { transform: none; transition: none; }
